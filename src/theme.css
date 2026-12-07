@@ -1,0 +1,146 @@
+.theme-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 44px;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.theme-switch span {
+  font-size: 1.15rem;
+  color: var(--blue);
+}
+.theme-switch:hover,
+.theme-switch[aria-checked="true"] {
+  border-color: var(--blue);
+}
+.portrait-composition .portrait-outline {
+  inset: -14px 14px 14px -14px;
+  border-color: var(--blue);
+}
+.about-more {
+  margin-top: 1rem;
+}
+.about-more summary {
+  width: fit-content;
+  min-height: 44px;
+  padding: 0.65rem 0.1rem;
+  cursor: pointer;
+  color: var(--blue);
+  font-weight: 700;
+}
+.about-more-close,
+.about-more[open] .about-more-open {
+  display: none;
+}
+.about-more[open] .about-more-close {
+  display: inline;
+}
+.about-more summary + p {
+  margin-top: 0.6rem;
+}
+.about-portrait {
+  margin: 1.25rem 0;
+  max-width: 420px;
+}
+.about-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 19%;
+  border-radius: 4px;
+}
+.about-education {
+  margin-top: 2rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--rule);
+}
+.about-education h3 {
+  font-size: 1.7rem;
+  margin-bottom: 0.75rem;
+}
+.about-education .education-note {
+  margin: 0.6rem 0;
+}
+.graduation-note {
+  color: var(--blue);
+  margin-top: 0.75rem;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #151e20;
+  --ink: #ebf3f1;
+  --muted: #adc0bd;
+  --rule: #435657;
+  --blue: #77dce0;
+  --surface: #1e2c2e;
+}
+[data-theme="dark"] .about,
+[data-theme="dark"] .always-learning {
+  background: var(--surface);
+}
+[data-theme="dark"] .about-lists,
+[data-theme="dark"] .learning-list article {
+  border-color: var(--rule);
+}
+[data-theme="dark"] .learning-list .mono {
+  color: var(--blue);
+}
+[data-theme="dark"] .skill-flip-card .skill-card-front {
+  background: #223335;
+}
+[data-theme="dark"] .skill-flip-card:nth-child(even) .skill-card-front {
+  background: #28383c;
+}
+[data-theme="dark"] .skill-card-back {
+  background: #234549;
+  color: var(--ink);
+}
+[data-theme="dark"] .skill-card-symbol,
+[data-theme="dark"] .skill-card-level {
+  color: var(--blue);
+}
+[data-theme="dark"] .skill-card-face,
+[data-theme="dark"] .skill-card-row,
+[data-theme="dark"] .skill-card-prompt {
+  border-color: #507476;
+}
+[data-theme="dark"] .skill-card-prompt {
+  color: var(--muted);
+}
+[data-theme="dark"] .contact {
+  background: #203b3e;
+  color: var(--ink);
+}
+[data-theme="dark"] .contact h2 em,
+[data-theme="dark"] .contact h2 > span {
+  color: var(--blue);
+}
+[data-theme="dark"] .contact :focus-visible {
+  outline-color: var(--blue);
+}
+[data-theme="dark"] .contact-bottom,
+[data-theme="dark"] .email-row button {
+  border-color: #507476;
+}
+[data-theme="dark"] .nav-contact:hover {
+  color: var(--paper) !important;
+}
+[data-theme="dark"] .skip-link:focus {
+  background: var(--paper);
+}
+
+@media (max-width: 760px) {
+  .about-side {
+    display: block;
+  }
+  .about-portrait {
+    width: 100%;
+  }
+}

@@ -1,0 +1,405 @@
+.project-feature {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  margin-block: 3rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 2rem;
+}
+.art-link {
+  grid-column: span 7;
+  position: relative;
+  display: block;
+  width: 100%;
+  text-align: left;
+  overflow: hidden;
+}
+.project-copy {
+  grid-column: span 5;
+}
+.project-1 .art-link,
+.project-3 .art-link {
+  grid-column: 6/-1;
+  grid-row: 1;
+}
+.project-1 .project-copy,
+.project-3 .project-copy {
+  grid-column: 1/6;
+  grid-row: 1;
+}
+.project-copy h3 {
+  font-size: clamp(2.8rem, 4.3vw, 4.8rem);
+  letter-spacing: -0.065em;
+  margin: 0.8rem 0;
+}
+.project-copy h3 button {
+  text-align: left;
+  letter-spacing: inherit;
+  line-height: 1.05;
+}
+.project-meta {
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.project-meta:before {
+  content: "";
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  background: var(--blue);
+  margin-right: 0.5rem;
+  border-radius: 50%;
+}
+.project-copy p:not(.category) {
+  max-width: 32rem;
+  margin: 1rem 0;
+  color: var(--muted);
+}
+.project-copy .underlined {
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+.project-art {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(1.25rem, 2.5vw, 2.5rem);
+  min-width: 0;
+  transition: filter 0.3s;
+}
+.art-link:hover .project-art {
+  filter: contrast(1.06);
+}
+.art-open {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 50%;
+  transition: translate 0.2s;
+}
+.art-link:hover .art-open {
+  translate: 2px -2px;
+}
+.art-header,
+.scan-bar,
+.scan-footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.art-header > span:first-child {
+  font-size: clamp(1.5rem, 3vw, 3rem);
+  letter-spacing: -0.07em;
+  font-weight: 600;
+}
+.art-header > .mono {
+  text-align: right;
+}
+.art-caption {
+  margin-top: 1.3rem;
+  padding-right: 2.4rem;
+  font-size: 0.69rem;
+}
+.neuro-art {
+  color: #eef5ff;
+  background: #142538;
+}
+.neuro-art b {
+  font-weight: 400;
+  color: #a4e4e8;
+}
+.neuro-art .mono,
+.scan-footer {
+  color: #afd6db;
+}
+.scan-window {
+  margin: 1.5rem auto 0;
+  max-width: 32rem;
+  padding: 1rem;
+  background: #0c1724;
+  border: 1px solid #476173;
+}
+.scan-bar {
+  border-bottom: 1px solid #394b5d;
+  padding-bottom: 0.6rem;
+  font-size: 0.65rem;
+}
+.scan-pair {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.8rem 0;
+}
+.scan-pair > div {
+  flex: 1;
+  background: #172432;
+  text-align: center;
+  padding: 0.3rem;
+}
+.scan-pair svg {
+  width: 80%;
+  display: block;
+  margin: auto;
+}
+.scan-pair small,
+.scan-footer {
+  font-size: 0.62rem;
+}
+.memento-art {
+  background: #ded4bb;
+  color: #483e30;
+}
+.memento-wordmark {
+  font-family: var(--serif);
+  font-size: clamp(3rem, 6vw, 6rem);
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+.memento-wordmark span {
+  display: inline-block;
+  font-size: 1.25rem;
+  margin-left: 1rem;
+  font-style: italic;
+  letter-spacing: -0.015em;
+}
+.screenshot-frame {
+  margin: 1.5rem 0 0.5rem;
+  background: #f5efe0;
+  padding: 0.55rem;
+  transform: rotate(-2deg);
+  border: 1px solid #aaa08c;
+}
+.screenshot-frame img,
+.detail-screenshot img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.routing-art {
+  background: #e4e9df;
+  color: #253326;
+}
+.routing-art svg {
+  width: 100%;
+  display: block;
+}
+.routing-art .art-header > span:first-child {
+  line-height: 1;
+}
+.derma-art {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 1rem;
+  background: #efd5be;
+  color: #38422d;
+}
+.derma-copy h3 {
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  margin: 0.6rem 0;
+  line-height: 0.94;
+}
+.derma-copy svg {
+  max-width: 6rem;
+  margin-top: 1.3rem;
+}
+.derma-art .art-caption {
+  grid-column: 1/-1;
+  margin: 0;
+}
+.derma-phone {
+  background: #f9f3e7;
+  border: 1px solid #a79880;
+  border-radius: 1.4rem;
+  padding: 1.15rem;
+  transform: rotate(3deg);
+}
+.derma-brand {
+  font: 1.8rem var(--serif);
+}
+.skin-shape {
+  height: 4rem;
+  margin: 0.8rem 0;
+  background: repeating-radial-gradient(
+    ellipse at 12% 0,
+    #ead8bf 0 10px,
+    #bd8269 11px,
+    #efdcc8 13px 19px
+  );
+  border-radius: 50% 50% 0 0;
+}
+.derma-phone small {
+  font: 0.62rem monospace;
+  display: block;
+}
+.derma-phone h4 {
+  font: 2rem/0.95 var(--serif);
+  margin: 0.65rem 0;
+}
+.derma-phone p {
+  font-size: 0.8rem;
+}
+.mock-button {
+  display: block;
+  background: #49533b;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.77rem;
+  margin: 0.7rem 0;
+}
+.project-dialog {
+  padding: 0;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  width: min(58rem, 94vw);
+  max-height: 90dvh;
+  overscroll-behavior: contain;
+}
+.project-dialog[open] {
+  animation: enter 0.2s ease-out;
+}
+.project-dialog::backdrop {
+  background: #151710ab;
+}
+.detail-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--paper);
+  padding: 0.55rem 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--rule);
+}
+.detail-toolbar button {
+  min-height: 44px;
+}
+.detail-content {
+  padding: clamp(1.2rem, 4vw, 3rem);
+}
+.detail-content h2 {
+  margin: 1rem 0;
+  font-size: clamp(2.9rem, 6vw, 5.5rem);
+}
+.detail-lead {
+  max-width: 38rem;
+}
+.detail-status {
+  margin: 1rem 0 2rem;
+}
+.detail-content .project-art {
+  max-width: 45rem;
+  margin-inline: auto;
+}
+.project-disclosure,
+.detail-screenshot figcaption {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0.6rem 0 1.5rem;
+}
+.detail-columns {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.detail-columns h3,
+.concept-process h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.6rem;
+}
+.detail-text {
+  margin-bottom: 1.5rem;
+}
+.feature-list {
+  padding-left: 1.2rem;
+  line-height: 1.6;
+}
+.stack-list {
+  margin-bottom: 1rem;
+}
+.next-project {
+  margin-top: 2rem;
+  border-top: 1px solid var(--rule);
+  padding: 1.2rem 0;
+  display: flex;
+  width: 100%;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+}
+.next-project span + span {
+  font-size: 1.4rem;
+}
+.concept-process > div {
+  display: flex;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+.concept-process > div > div {
+  flex: 1;
+  border: 1px solid var(--rule);
+  padding: 0.8rem;
+}
+.wire-block,
+.wire-line {
+  background: #dad6ca;
+  margin: 0.6rem 0;
+  height: 2.5rem;
+}
+.wire-line {
+  height: 0.4rem;
+}
+.wire-line.short {
+  width: 60%;
+}
+@media (max-width: 760px) {
+  .project-feature {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    margin-block: 2rem;
+  }
+  .project-copy h3 {
+    font-size: 2.7rem;
+  }
+  .art-header > .mono {
+    font-size: 0.64rem;
+  }
+  .detail-columns {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .concept-process > div {
+    flex-direction: column;
+  }
+  .derma-phone {
+    padding: 0.8rem;
+  }
+  .derma-phone h4 {
+    font-size: 1.6rem;
+  }
+  .derma-copy svg {
+    max-width: 4rem;
+  }
+  .detail-toolbar > .mono {
+    font-size: 0.65rem;
+  }
+  .art-caption {
+    font-size: 0.63rem;
+  }
+  .scan-bar,
+  .scan-footer {
+    flex-wrap: wrap;
+  }
+}

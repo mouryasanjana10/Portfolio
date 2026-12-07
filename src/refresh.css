@@ -1,0 +1,288 @@
+.hero-background {
+  height: auto;
+}
+.hero-background .cursor-grid__canvas {
+  opacity: 0.8;
+}
+.hero-background .hero {
+  position: relative;
+}
+.portrait-composition {
+  grid-column: span 6;
+  position: relative;
+  width: 85%;
+  max-width: 480px;
+  justify-self: center;
+  margin: 1.5rem 0 1rem;
+}
+.portrait-composition > img {
+  width: 100%;
+  height: clamp(360px, 36vw, 510px);
+  object-fit: cover;
+  object-position: 48% 25%;
+  display: block;
+  border-radius: 46% 46% 3px 3px;
+}
+.portrait-outline {
+  position: absolute;
+  inset: -14px 14px 60px -14px;
+  border: 1px solid #007b87;
+  border-radius: 46% 46% 3px 3px;
+  pointer-events: none;
+}
+.portrait-composition figcaption {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1rem;
+  color: #07565e;
+}
+.portrait-composition figcaption svg {
+  width: 48px;
+  stroke: currentColor;
+  stroke-width: 0.7;
+}
+.portrait-composition figcaption span {
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
+.portrait-composition figcaption em {
+  font-size: 1.5rem;
+}
+.primary-link {
+  background: #57d7db;
+  color: #092b30;
+}
+.primary-link:hover {
+  background: #80e5e7;
+}
+.contact {
+  background: #57d7db;
+  color: #092b30;
+}
+.contact h2 em,
+.contact h2 > span {
+  color: #074e56;
+}
+.contact-bottom {
+  border-color: #1d717c80;
+}
+.email-row button {
+  border-color: #1d717c80;
+}
+.contact :focus-visible {
+  outline-color: #092b30;
+}
+.about {
+  background: #e8efea;
+}
+.gallery-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--rule);
+  min-height: 230px;
+}
+.gallery-summary h3 {
+  font-size: clamp(2.3rem, 4vw, 3.6rem);
+  letter-spacing: -0.055em;
+  margin-top: 0.7rem;
+}
+.gallery-summary .category {
+  text-transform: uppercase;
+}
+.gallery-tech {
+  margin: 0.8rem 0;
+  color: var(--muted);
+}
+.selected-work .ag-panel {
+  box-shadow: none;
+  background: #123139;
+  text-align: left;
+}
+.selected-work .ag-panel:focus-visible {
+  outline: 3px solid #007b87;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+.selected-work .ag-panel__media {
+  height: 100%;
+}
+.selected-work .ag-panel__media .project-art {
+  min-height: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem 2rem 4.5rem;
+}
+.selected-work .ag-panel__media .art-caption {
+  font-size: 0.65rem;
+}
+.selected-work .ag-panel__media .art-header > .mono {
+  display: none;
+}
+.selected-work .ag-panel__media .project-art .art-header > span:first-child {
+  font-size: 2.3rem;
+}
+.selected-work .ag-panel__media .scan-window {
+  width: 100%;
+  max-width: 350px;
+  margin-top: 1rem;
+}
+.selected-work .ag-panel__media .scan-pair svg {
+  max-height: 155px;
+}
+.selected-work .ag-panel__media .memento-wordmark {
+  font-size: 4rem;
+}
+.selected-work .ag-panel__media .screenshot-frame {
+  max-width: 500px;
+  align-self: center;
+}
+.selected-work .ag-panel__media .routing-art > svg {
+  max-height: 280px;
+}
+.selected-work .ag-panel__media .derma-art {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.selected-work .ag-panel__overlay {
+  background: linear-gradient(transparent 65%, #092b30e6);
+}
+.selected-work .ag-panel__bar {
+  box-shadow: none;
+}
+.selected-work .ag-panel__text {
+  white-space: normal;
+  font-size: 1.1rem;
+}
+.always-learning {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  background: #e7f0ec;
+}
+.always-learning h2 {
+  margin: 1rem 0 1.5rem;
+}
+.always-learning > div > p {
+  max-width: 32rem;
+  color: var(--muted);
+}
+.always-learning svg {
+  display: block;
+  width: 140px;
+  margin-top: 2rem;
+  color: var(--blue);
+  stroke: currentColor;
+  stroke-width: 0.35;
+}
+.learning-list article {
+  padding: 1.5rem 0;
+  border-top: 1px solid #b6ccc8;
+}
+.learning-list .mono {
+  color: #00717d;
+}
+.learning-list h3 {
+  font-size: 1.65rem;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+  margin: 0.7rem 0;
+}
+.learning-list p {
+  color: var(--muted);
+}
+@media (max-width: 760px) {
+  .portrait-composition {
+    grid-column: auto;
+    width: 85%;
+    max-width: 370px;
+    margin: 1rem 0;
+  }
+  .portrait-composition > img {
+    height: 390px;
+  }
+  .gallery-summary,
+  .always-learning {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .gallery-summary {
+    min-height: 0;
+  }
+  .always-learning svg {
+    display: none;
+  }
+  .selected-work .ag-panel__media .project-art {
+    padding: 1.2rem 1.2rem 3rem;
+  }
+}
+@media (max-width: 520px) {
+  .selected-work .ag-panel__media .neuro-art .art-header {
+    display: none;
+  }
+  .selected-work .ag-panel__media .neuro-art .scan-window {
+    padding: 0.6rem;
+    margin-top: 0;
+  }
+  .selected-work .ag-panel__media .neuro-art .scan-pair {
+    padding: 0.4rem 0;
+  }
+  .selected-work .ag-panel__media .neuro-art .art-caption {
+    margin-top: 0.6rem;
+  }
+  .selected-work .accordion-gallery {
+    height: 650px !important;
+  }
+  .selected-work .ag-panel {
+    min-height: 66px;
+  }
+  .selected-work .ag-panel__media {
+    height: 365px !important;
+  }
+  .selected-work .ag-panel__media .project-art .art-header > span:first-child {
+    font-size: 1.6rem;
+  }
+  .selected-work .ag-panel__media .art-caption {
+    font-size: 0.6rem;
+    padding-right: 0;
+  }
+  .selected-work .ag-panel__label {
+    bottom: 12px;
+  }
+  .selected-work .ag-panel__media .project-art {
+    padding-bottom: 3.6rem;
+  }
+  .selected-work .ag-panel:not(.ag-panel--active) .ag-panel__label {
+    bottom: 20px;
+  }
+  .selected-work .ag-panel:not(.ag-panel--active) .ag-panel__text {
+    opacity: 1 !important;
+    transform: none !important;
+    font-size: 0.85rem;
+  }
+  .selected-work .ag-panel:not(.ag-panel--active) .ag-panel__overlay {
+    background: #092b30b3;
+  }
+  .selected-work .ag-panel__media .scan-pair svg {
+    max-height: 115px;
+  }
+  .selected-work .ag-panel__media .derma-phone {
+    padding: 0.7rem;
+  }
+  .selected-work .ag-panel__media .derma-copy h3 {
+    font-size: 2.2rem;
+  }
+  .selected-work .ag-panel__media .derma-copy svg {
+    width: 3rem;
+    margin-top: 0.5rem;
+  }
+  .selected-work .ag-panel__media .skin-shape {
+    height: 2.5rem;
+  }
+}
